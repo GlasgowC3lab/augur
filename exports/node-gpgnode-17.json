@@ -1,0 +1,12 @@
+{
+    "ram": 64,
+    "cores": 32,
+    "io_read": 107.0,
+    "io_write": 90.0,
+    "sysbench": 308.63,
+    "z7b": 1782.0,
+    "bench_time": 210.249,
+"dynamic": 0.6198030303030299,
+ "static": 55.97136363636366,
+ "memory_coeff": 0.262427
+}

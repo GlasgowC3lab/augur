@@ -1,0 +1,338 @@
+{
+  "PREPARE_GENOME:CUSTOM_GETCHROMSIZES": {
+    "profiling_data": [
+      "2.9311412777751684,18000.0,47.5", "2.9311412777751684,23000.0,37.9", "2.9311412777751684,22000.0,38.6"
+    ],
+    "usage": 41.333333333333336,
+    "model_type": "Median"
+  },
+  "PREPARE_GENOME:GTF_FILTER": {
+    "profiling_data": [
+      "3.7843204494565725,35000.0,43.1", "3.7843204494565725,36000.0,39.9", "3.7843204494565725,21000.0,77.9"
+    ],
+    "usage": 53.63333333333333,
+    "model_type": "Median"
+  },
+  "PREPARE_GENOME:MAKE_TRANSCRIPTS_FASTA": {
+    "profiling_data": [
+      "3.711848746985197,46203.0,99.8", "3.711848746985197,46364.0,99.8", "3.711848746985197,46324.0,99.8"
+    ],
+    "usage": 99.8,
+    "model_type": "Median"
+  },
+  "PREPARE_GENOME:SALMON_INDEX": {
+    "profiling_data": [
+      "3.201823995448649,1938000.0,420.2", "3.201823995448649,1929000.0,422.5", "3.201823995448649,1943000.0,420.2"
+    ],
+    "usage": 420.9666666666667,
+    "model_type": "Median"
+  },
+  "BAM_STATS_SAMTOOLS:SAMTOOLS_FLAGSTAT": {
+    "profiling_data": [
+      "0.1690577818080783,2000.0,152.7", "0.17701358068734407,2000.0,144.3", "0.12642031349241734,1000.0,140.6", "0.13215380255132914,1000.0,139.5", "0.2371799685060978,2000.0,158.1", "0.24909233767539263,1000.0,142.5"
+    ],
+    "usage": 146.28333333333333,
+    "model_type": "Median"
+  },
+  "BAM_STATS_SAMTOOLS:SAMTOOLS_IDXSTATS": {
+    "profiling_data": [
+      "0.1690577818080783,0.0,100.0", "0.17701358068734407,0.0,136.2", "0.12642031349241734,0.0,101.6", "0.13215380255132914,0.0,104.3", "0.2371799685060978,0.0,130.6", "0.24909233767539263,0.0,104.3"
+    ],
+    "usage": 112.83333333333331,
+    "model_type": "Median"
+  },
+  "BAM_STATS_SAMTOOLS:SAMTOOLS_STATS": {
+    "profiling_data": [
+      "3.1001990595832467,7000.0,126.1", "3.1081548584625125,7000.0,122.5", "3.0575615912675858,4000.0,121.6", "3.0632950803264976,5000.0,122.4", "3.168321246281266,8000.0,126.1", "3.180233615450561,9000.0,122.6"
+    ],
+    "usage": 123.55000000000001,
+    "model_type": "LinearRegression"
+  },
+  "BAM_SORT_STATS_SAMTOOLS:SAMTOOLS_INDEX": {
+    "profiling_data": [
+      "0.1674366993829608,1000.0,144.8", "0.12482760287821293,1000.0,142.2", "0.23551851138472557,1000.0,147.3"
+    ],
+    "usage": 144.76666666666668,
+    "model_type": "Median"
+  },
+  "BAM_SORT_STATS_SAMTOOLS:SAMTOOLS_SORT": {
+    "profiling_data": [
+      "3.2086134208366275,5000.0,518.3", "3.134025728330016,4000.0,541.7", "3.3352757515385747,6000.0,547.2"
+    ],
+    "usage": 535.7333333333333,
+    "model_type": "LinearRegression"
+  },
+  "ALIGN_STAR:STAR_ALIGN_IGENOMES": {
+    "profiling_data": [
+      "31.804072440601885,503968.0,207.4", "31.75031891092658,432000.0,179.5", "31.89244367927313,439779.0,318.7"
+    ],
+    "usage": 235.19999999999996,
+    "model_type": "Median"
+  },
+  "BAM_MARKDUPLICATES_PICARD:PICARD_MARKDUPLICATES": {
+    "profiling_data": [
+      "3.0985786421224475,54000.0,136.7", "3.0559695456176996,44000.0,139.0", "3.1666604541242123,74000.0,128.8"
+    ],
+    "usage": 134.83333333333334,
+    "model_type": "LinearRegression"
+  },
+  "BAM_MARKDUPLICATES_PICARD:SAMTOOLS_INDEX": {
+    "profiling_data": [
+      "0.1753900395706296,1000.0,143.9", "0.1305592218413949,1000.0,138.1", "0.24742737133055925,2000.0,147.4"
+    ],
+    "usage": 143.13333333333333,
+    "model_type": "LinearRegression"
+  },
+  "BAM_RSEQC:RSEQC_BAMSTAT": {
+    "profiling_data": [
+      "0.1753900395706296,10000.0,133.0", "0.1305592218413949,7000.0,141.2", "0.24742737133055925,14000.0,123.3"
+    ],
+    "usage": 132.5,
+    "model_type": "LinearRegression"
+  },
+  "BAM_RSEQC:RSEQC_INFEREXPERIMENT": {
+    "profiling_data": [
+      "0.19931737519800663,2000.0,224.3", "0.15448655746877193,2000.0,234.9", "0.2713547069579363,3000.0,235.4"
+    ],
+    "usage": 231.53333333333333,
+    "model_type": "LinearRegression"
+  },
+  "BAM_RSEQC:RSEQC_INNERDISTANCE": {
+    "profiling_data": [
+      "0.19931737519800663,54000.0,108.9", "0.15448655746877193,47000.0,110.0", "0.2713547069579363,53000.0,108.9"
+    ],
+    "usage": 109.26666666666667,
+    "model_type": "GradientBoostingRegressor"
+  },
+  "BAM_RSEQC:RSEQC_JUNCTIONANNOTATION": {
+    "profiling_data": [
+      "0.19931737519800663,12000.0,137.1", "0.15448655746877193,10000.0,146.6", "0.2713547069579363,17000.0,126.0"
+    ],
+    "usage": 136.56666666666666,
+    "model_type": "LinearRegression"
+  },
+  "BAM_RSEQC:RSEQC_JUNCTIONSATURATION": {
+    "profiling_data": [
+      "0.19931737519800663,15000.0,131.1", "0.15448655746877193,11000.0,142.1", "0.2713547069579363,18000.0,126.5"
+    ],
+    "usage": 133.23333333333332,
+    "model_type": "LinearRegression"
+  },
+  "BAM_RSEQC:RSEQC_READDISTRIBUTION": {
+    "profiling_data": [
+      "0.19931737519800663,52000.0,106.2", "0.15448655746877193,49000.0,105.3", "0.2713547069579363,57000.0,105.4"
+    ],
+    "usage": 105.63333333333333,
+    "model_type": "LinearRegression"
+  },
+  "BAM_RSEQC:RSEQC_READDUPLICATION": {
+    "profiling_data": [
+      "0.1753900395706296,15000.0,131.5", "0.1305592218413949,12000.0,138.8", "0.24742737133055925,22000.0,120.8"
+    ],
+    "usage": 130.36666666666667,
+    "model_type": "LinearRegression"
+  },
+  "BEDGRAPH_BEDCLIP_BEDGRAPHTOBIGWIG_FORWARD:UCSC_BEDCLIP": {
+    "profiling_data": [
+      "0.0388260493054986,0.0,99.6", "0.029825987294316292,0.0,99.0", "0.05329165607690811,1000.0,100.2"
+    ],
+    "usage": 99.60000000000001,
+    "model_type": "LinearRegression"
+  },
+  "BEDGRAPH_BEDCLIP_BEDGRAPHTOBIGWIG_FORWARD:UCSC_BEDGRAPHTOBIGWIG": {
+    "profiling_data": [
+      "0.0388260493054986,3000.0,100.1", "0.029825987294316292,3000.0,100.1", "0.05329165607690811,4000.0,100.2"
+    ],
+    "usage": 100.13333333333333,
+    "model_type": "LinearRegression"
+  },
+  "BEDGRAPH_BEDCLIP_BEDGRAPHTOBIGWIG_REVERSE:UCSC_BEDCLIP": {
+    "profiling_data": [
+      "0.03900700435042381,0.0,100.7", "0.029855534434318542,0.0,96.2", "0.05365349631756544,1000.0,96.3"
+    ],
+    "usage": 97.73333333333333,
+    "model_type": "LinearRegression"
+  },
+  "BEDGRAPH_BEDCLIP_BEDGRAPHTOBIGWIG_REVERSE:UCSC_BEDGRAPHTOBIGWIG": {
+    "profiling_data": [
+      "0.03900700435042381,3000.0,100.4", "0.029855534434318542,3000.0,99.8", "0.05365349631756544,5000.0,99.1"
+    ],
+    "usage": 99.76666666666665,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:BEDTOOLS_GENOMECOV_FW": {
+    "profiling_data": [
+      "0.1753900395706296,31846.0,106.4", "0.1305592218413949,28946.0,105.2", "0.24742737133055925,36590.0,107.3"
+    ],
+    "usage": 106.30000000000001,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:BEDTOOLS_GENOMECOV_REV": {
+    "profiling_data": [
+      "0.1753900395706296,31524.0,106.0", "0.1305592218413949,29141.0,105.2", "0.24742737133055925,36344.0,106.9"
+    ],
+    "usage": 106.03333333333335,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:DESEQ2_QC_PSEUDO": {
+    "profiling_data": [
+      "0.0016592452302575111,12930.0,125.0", "0.0016504451632499695,14033.0,118.8", "0.001667252741754055,13130.0,124.4"
+    ],
+    "usage": 122.73333333333335,
+    "model_type": "Median"
+  },
+  "RNASEQ:DESEQ2_QC_STAR_SALMON": {
+    "profiling_data": [
+      "0.001667167991399765,12982.0,124.5", "0.0016584144905209541,13162.0,123.8", "0.0016751773655414581,13310.0,121.9"
+    ],
+    "usage": 123.40000000000002,
+    "model_type": "Median"
+  },
+  "RNASEQ:DUPRADAR": {
+    "profiling_data": [
+      "0.9560975087806582,46000.0,112.1", "0.9112666910514235,40000.0,113.8", "1.028134840540588,55000.0,109.6"
+    ],
+    "usage": 111.83333333333333,
+    "model_type": "LinearRegression"
+  },
+  "FASTQ_FASTQC_UMITOOLS_TRIMGALORE:FASTQC": {
+    "profiling_data": [
+      "0.2132274629548192,18000.0,185.6", "0.15538387838751078,13000.0,199.8", "0.3082965612411499,23000.0,191.5"
+    ],
+    "usage": 192.29999999999998,
+    "model_type": "LinearRegression"
+  },
+  "FASTQ_FASTQC_UMITOOLS_TRIMGALORE:TRIMGALORE": {
+    "profiling_data": [
+      "0.2132274629548192,58980.0,664.4", "0.15538387838751078,44960.0,643.6", "0.3082965612411499,85254.0,673.5"
+    ],
+    "usage": 660.5,
+    "model_type": "LinearRegression"
+  },
+  "FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT": {
+    "profiling_data": [
+      "0.2132274629548192,7000.0,99.9", "0.15538387838751078,5000.0,99.1", "0.3082965612411499,9000.0,100.0"
+    ],
+    "usage": 99.66666666666667,
+    "model_type": "LinearRegression"
+  },
+  "FASTQ_QC_TRIM_FILTER_SETSTRANDEDNESS:FQ_LINT_AFTER_TRIMMING": {
+    "profiling_data": [
+      "0.19764844700694084,6000.0,100.1", "0.14389491733163595,4000.0,100.3", "0.28601968567818403,10000.0,100.1"
+    ],
+    "usage": 100.16666666666667,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:MULTIQC": {
+    "profiling_data": [
+      "0.012666307389736176,24828.0,140.8", "0.012649450451135635,28220.0,128.0", "0.012694803066551685,26967.0,134.4"
+    ],
+    "usage": 134.4,
+    "model_type": "Median"
+  },
+  "RNASEQ:MULTIQC_CUSTOM_BIOTYPE": {
+    "profiling_data": [
+      "0.025463693775236607,0.0,79.0", "0.025463689118623734,0.0,77.4", "0.025463693775236607,1000.0,80.0"
+    ],
+    "usage": 78.8,
+    "model_type": "Median"
+  },
+  "RNASEQ:QUALIMAP_RNASEQ": {
+    "profiling_data": [
+      "1.0265708034858108,84000.0,137.0", "0.9603947652503848,74000.0,140.7", "1.138456678017974,108000.0,128.1"
+    ],
+    "usage": 135.26666666666665,
+    "model_type": "LinearRegression"
+  },
+  "QUANTIFY_PSEUDO_ALIGNMENT:CUSTOM_TX2GENE": {
+    "profiling_data": [
+      "0.7912688329815865,52000.0,100.1", "0.7912480840459466,51000.0,100.0", "0.7912768935784698,52000.0,100.1"
+    ],
+    "usage": 100.06666666666666,
+    "model_type": "LinearRegression"
+  },
+  "QUANTIFY_PSEUDO_ALIGNMENT:SALMON_QUANT": {
+    "profiling_data": [
+      "17.441802138462663,95000.0,215.5", "17.388048608787358,146000.0,114.0", "17.530173377133906,104000.0,250.4"
+    ],
+    "usage": 193.29999999999998,
+    "model_type": "Median"
+  },
+  "QUANTIFY_PSEUDO_ALIGNMENT:SE_GENE_UNIFIED": {
+    "profiling_data": [
+      "0.015470802783966064,26000.0,106.1", "0.01543828658759594,26000.0,105.8", "0.015497173182666302,26000.0,106.1"
+    ],
+    "usage": 106.0,
+    "model_type": "Median"
+  },
+  "QUANTIFY_PSEUDO_ALIGNMENT:SE_TRANSCRIPT_UNIFIED": {
+    "profiling_data": [
+      "0.02711415383964777,69000.0,102.2", "0.027079535648226738,70000.0,101.9", "0.027140854857861996,69000.0,102.2"
+    ],
+    "usage": 102.10000000000001,
+    "model_type": "Median"
+  },
+  "QUANTIFY_PSEUDO_ALIGNMENT:TXIMETA_TXIMPORT": {
+    "profiling_data": [
+      "0.017802552320063114,19000.0,105.7", "0.017781803384423256,18000.0,107.1", "0.01781061291694641,18000.0,105.3"
+    ],
+    "usage": 106.03333333333335,
+    "model_type": "Median"
+  },
+  "QUANTIFY_STAR_SALMON:CUSTOM_TX2GENE": {
+    "profiling_data": [
+      "0.7913327300921082,52000.0,100.1", "0.7913203593343496,51000.0,100.2", "0.7913527945056558,52000.0,99.9"
+    ],
+    "usage": 100.06666666666668,
+    "model_type": "LinearRegression"
+  },
+  "QUANTIFY_STAR_SALMON:SALMON_QUANT": {
+    "profiling_data": [
+      "1.3694846015423536,40000.0,210.7", "1.285197434015572,38000.0,192.9", "1.5152983712032437,47000.0,247.0"
+    ],
+    "usage": 216.86666666666667,
+    "model_type": "LinearRegression"
+  },
+  "QUANTIFY_STAR_SALMON:SE_GENE_UNIFIED": {
+    "profiling_data": [
+      "0.015502728521823883,25000.0,105.8", "0.015486733056604862,26000.0,106.2", "0.015540778636932373,26000.0,106.1"
+    ],
+    "usage": 106.03333333333335,
+    "model_type": "Median"
+  },
+  "QUANTIFY_STAR_SALMON:SE_TRANSCRIPT_UNIFIED": {
+    "profiling_data": [
+      "0.027177785523235798,68000.0,102.3", "0.02722178865224123,69000.0,102.2", "0.027276980690658092,69000.0,101.9"
+    ],
+    "usage": 102.13333333333333,
+    "model_type": "LinearRegression"
+  },
+  "QUANTIFY_STAR_SALMON:TXIMETA_TXIMPORT": {
+    "profiling_data": [
+      "0.017866449430584908,20000.0,108.3", "0.01785407867282629,18000.0,108.6", "0.017886513844132423,20000.0,107.3"
+    ],
+    "usage": 108.06666666666666,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:SAMTOOLS_SORT_QUALIMAP": {
+    "profiling_data": [
+      "3.106531317345798,6000.0,539.2", "3.0617004996165633,4000.0,536.2", "3.1785686491057277,9000.0,531.9"
+    ],
+    "usage": 535.7666666666668,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:STRINGTIE_STRINGTIE": {
+    "profiling_data": [
+      "0.9560975087806582,29000.0,177.2", "0.9112666910514235,26000.0,174.4", "1.028134840540588,30000.0,180.6"
+    ],
+    "usage": 177.4,
+    "model_type": "LinearRegression"
+  },
+  "RNASEQ:SUBREAD_FEATURECOUNTS": {
+    "profiling_data": [
+      "0.9560975087806582,16000.0,121.5", "0.9112666910514235,16000.0,115.9", "1.028134840540588,15000.0,132.1"
+    ],
+    "usage": 123.16666666666667,
+    "model_type": "Median"
+  }
+}
